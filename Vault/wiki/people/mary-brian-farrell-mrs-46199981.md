@@ -19,7 +19,7 @@ tags: [person]
 
 ## Spouses
 
-- [John Brian](john-brian-46200105.md) (m. Jan 1945, Brentford, Middlesex, United Kingdom)
+- [John Brian (O'Brien)](john-brian-o-brien-46200105.md) (m. Jan 1945, Brentford, Middlesex, United Kingdom)
 
 ## Siblings
 

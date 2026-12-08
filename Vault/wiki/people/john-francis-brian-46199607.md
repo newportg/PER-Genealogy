@@ -14,7 +14,7 @@ tags: [person]
 
 ## Parents
 
-- [John Brian](john-brian-46200105.md)
+- [John Brian (O'Brien)](john-brian-o-brien-46200105.md)
 - [Mary Brian (Farrell) Mrs](mary-brian-farrell-mrs-46199981.md) (1924–)
 
 ## Spouses

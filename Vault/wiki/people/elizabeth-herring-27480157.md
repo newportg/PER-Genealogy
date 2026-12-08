@@ -18,7 +18,7 @@ None recorded
 
 ## Spouses
 
-- [Richard Brooks 2](richard-brooks-2-27480162.md) (1732–1808)
+- [Richard Brooks (1732)](richard-brooks-1732-27480162.md) (1732–1808)
 
 ## Siblings
 

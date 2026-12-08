@@ -14,7 +14,7 @@ tags: [person]
 
 ## Parents
 
-- [Richard Brooks 2](richard-brooks-2-27480162.md) (1732–1808)
+- [Richard Brooks (1732)](richard-brooks-1732-27480162.md) (1732–1808)
 - [Elizabeth Herring](elizabeth-herring-27480157.md) (1739–1787)
 
 ## Spouses

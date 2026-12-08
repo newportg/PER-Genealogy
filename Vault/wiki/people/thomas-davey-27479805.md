@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [John Davy](john-davy-27485690.md) (1777–1825)
+- [Hannah Siver](hannah-siver-27485691.md) (1780–1825)
 
 ## Spouses
 

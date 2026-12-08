@@ -19,7 +19,7 @@ tags: [person]
 
 ## Spouses
 
-None recorded
+- [Prendergast](prendergast-27485495.md)
 
 ## Siblings
 
@@ -34,7 +34,7 @@ None recorded
 
 ## Children
 
-None recorded
+- [Brian Prendergast](brian-prendergast-27484965.md)
 
 ## Sources in the family tree
 

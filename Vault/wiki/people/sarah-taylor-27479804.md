@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Stephen Taylor](stephen-taylor-27485569.md) (1786–1838)
+- [Elizabeth Smith](elizabeth-smith-27485575.md) (1796–)
 
 ## Spouses
 
