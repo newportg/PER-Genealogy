@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0f">
+  <title>Family Explorer | Newport Family Tree</title>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="family.css?v=3">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="data.js?v=3" defer></script>
+  <script src="places.js?v=3" defer></script>
+  <script src="app.js?v=3" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Family Explorer home">
+      <span class="brand-mark" aria-hidden="true">F</span>
+      <span>Family <span class="brand-light">Explorer</span><small>NEWPORT FAMILY TREE</small></span>
+    </a>
+    <div class="header-actions">
+      <button class="button button-quiet" id="theme-toggle" type="button" aria-label="Switch to light theme">Light theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div>
+        <div class="eyebrow">GENEALOGY <span class="eyebrow-line"></span> GEDCOM EXPLORER</div>
+        <h1>Every person, clearly connected.</h1>
+        <p>Browse people from the family tree and follow links to parents, spouses, siblings and children.</p>
+      </div>
+      <span class="mode-badge"><span aria-hidden="true"></span> <strong id="total">0</strong>&nbsp;PEOPLE</span>
+    </section>
+
+    <section class="workspace" aria-label="Family workspace">
+      <section class="catalogue panel" aria-labelledby="catalogue-title">
+        <div class="panel-heading">
+          <div>
+            <div class="section-kicker">PEOPLE</div>
+            <h2 id="catalogue-title">Family members</h2>
+          </div>
+          <span class="count-pill" id="count">0</span>
+        </div>
+        <label class="search-wrap">
+          <span aria-hidden="true">&#128269;</span>
+          <input id="search" type="search" placeholder="Search by name or year" autocomplete="off" aria-label="Search people">
+        </label>
+        <div class="list-caption"><span>NAME</span><span>LIFESPAN</span></div>
+        <ul class="index-list" id="list"></ul>
+      </section>
+
+      <section class="detail panel" id="detail" aria-live="polite" aria-label="Person detail"></section>
+    </section>
+  </main>
+</body>
+</html>

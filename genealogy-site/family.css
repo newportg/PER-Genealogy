@@ -1,0 +1,51 @@
+.index-list { max-height: 640px; }
+.index-row { min-height: 52px; }
+.index-row-copy strong { font-size: 13px; }
+.life { color: var(--muted); font-size: 10px; white-space: nowrap; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; margin: 6px 0 18px; }
+.fact { border: 1px solid var(--border); border-radius: 10px; background: var(--raised); padding: 11px 13px; }
+.fact .section-kicker { margin-bottom: 4px; }
+.fact div:last-child { font-size: 13px; }
+.fact small { display: block; color: var(--muted); font-size: 11px; }
+.rel-group { margin-top: 16px; }
+.rel-group h3 { margin: 0 0 8px; font-size: 11px; letter-spacing: 1.4px; color: var(--muted); display: flex; gap: 8px; align-items: center; }
+.rel-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; }
+.rel-card { text-align: left; display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 9px; background: var(--raised); color: var(--text); cursor: pointer; }
+.rel-card:hover { background: var(--selected); border-color: #7772f5; }
+.rel-card strong { font-size: 13px; }
+.rel-card small { color: var(--muted); font-size: 11px; }
+.none { color: var(--muted); font-size: 12px; margin: 0; }
+.view-tabs { display: flex; gap: 8px; margin-bottom: 14px; }
+.view-tabs .active { background: var(--selected); border-color: #7772f5; color: var(--accent); }
+.tree-view { display: flex; flex-direction: column; gap: 22px; }
+.tree-section h3 { margin: 0 0 10px; font-size: 11px; letter-spacing: 1.4px; color: var(--muted); }
+.tree-card { text-align: left; display: flex; flex-direction: column; gap: 1px; min-width: 190px; max-width: 240px; padding: 7px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--raised); color: var(--text); cursor: pointer; }
+.tree-card:hover { background: var(--selected); border-color: #7772f5; }
+.tree-card.current { background: var(--selected); border-color: #7772f5; cursor: default; }
+.tree-card strong { font-size: 12px; }
+.tree-card small { color: var(--muted); font-size: 10px; }
+.pedigree { overflow-x: auto; padding-bottom: 8px; }
+.pt-node { display: flex; align-items: center; }
+.pt-parents { display: flex; flex-direction: column; margin-left: 22px; border-left: 1px solid var(--border); position: relative; }
+.pt-parents > .pt-node { position: relative; padding: 4px 0 4px 22px; }
+.pt-parents > .pt-node::before { content: ""; position: absolute; left: 0; top: 50%; width: 22px; border-top: 1px solid var(--border); }
+.pt-parents > .pt-node:first-child::after, .pt-parents > .pt-node:last-child::after { content: ""; position: absolute; left: -1px; width: 1px; background: var(--surface); }
+.pt-parents > .pt-node:first-child::after { top: 0; height: 50%; }
+.pt-parents > .pt-node:last-child::after { bottom: 0; height: 50%; }
+.pt-parents > .pt-node:only-child::after { display: none; }
+.dt-node { padding: 3px 0; }
+.dt-children { margin-left: 18px; padding-left: 18px; border-left: 1px solid var(--border); }
+.map-controls { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+.map-controls input[type=range] { flex: 1; min-width: 200px; accent-color: #7772f5; }
+.map-controls select { min-height: 38px; border: 1px solid var(--border); border-radius: 8px; background: var(--raised); color: var(--text); padding: 0 8px; }
+.map-year-label { min-width: 44px; font-size: 16px; }
+.map-status { color: var(--muted); font-size: 12px; margin: 0 0 8px; }
+.map-canvas { height: 520px; border-radius: 10px; border: 1px solid var(--border); z-index: 0; }
+.map-popup { display: flex; flex-direction: column; gap: 3px; max-height: 220px; overflow-y: auto; }
+.map-person { text-align: left; background: none; border: 0; padding: 2px 0; color: #514bb1; cursor: pointer; font-size: 12px; }
+.map-person:hover { text-decoration: underline; }
+.side-legend { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 12px; color: var(--muted); font-size: 11px; }
+.side-key { border-left: 4px solid; padding: 2px 8px; background: var(--soft); border-radius: 4px; }
+.tree-card.side-P { border-left: 4px solid #4aa3ff; }
+.tree-card.side-M { border-left: 4px solid #ff8a5c; }
+.tree-card.side-B { border-left: 4px solid #b27cff; }

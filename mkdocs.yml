@@ -1,0 +1,29 @@
+site_name: Newport Family Tree
+site_description: Family tree notes for the Newport family
+docs_dir: Vault
+
+theme:
+  name: material
+  custom_dir: overrides
+  features:
+    - navigation.top
+    - search.highlight
+
+markdown_extensions:
+  - attr_list
+
+extra_css:
+  - assets/header.css
+
+exclude_docs: |
+  AGENTS.md
+  raw/**
+  archive/**
+  prompts/**
+  templates/**
+  projects/**
+
+nav:
+  - Home: README.md
+  - People: wiki/people/index.md
+  - Military records: wiki/military-research.md

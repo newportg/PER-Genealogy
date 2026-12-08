@@ -1,0 +1,41 @@
+---
+title: "Patrick ‘Paddy’ FARRELL"
+gedcom_id: I162827336630
+sex: M
+born: "13 May 1927, Meanus, Bruff, Limerick, Ireland"
+died: "20 Dec 2018, Melbourne, Victoria, Australia"
+tags: [person]
+---
+
+# Patrick ‘Paddy’ FARRELL
+
+- **Born:** 13 May 1927, Meanus, Bruff, Limerick, Ireland
+- **Died:** 20 Dec 2018, Melbourne, Victoria, Australia
+
+## Parents
+
+- [John ‘Ghandi’ FARRELL](john-ghandi-farrell-27335953.md) (1887–1965)
+- [Mary McNamara](mary-mcnamara-27335940.md) (1887–1949)
+
+## Spouses
+
+None recorded
+
+## Siblings
+
+- [James ‘Chucks’ FARRELL](james-chucks-farrell-27336626.md) (1910–1979)
+- [Thomas Farrell](thomas-farrell-27336623.md) (1911–1990)
+- [Anne (Nan) Rahilly Mrs](anne-nan-rahilly-mrs-27336629.md) (1915–1978)
+- [Helena (Nell) Farrell](helena-nell-farrell-27336625.md) (1916–1958)
+- [Michael Joseph\Mick FARRELL](michael-joseph-mick-farrell-27336624.md) (1918–1990)
+- [Bridget (Bridie) Farrell](bridget-bridie-farrell-27336627.md) (1920–)
+- [John Christopher Farrell](john-christopher-farrell-27336628.md) (1921–2004)
+- [Mary Brian (Farrell) Mrs](mary-brian-farrell-mrs-46199981.md) (1924–)
+
+## Children
+
+None recorded
+
+## Sources in the family tree
+
+- Ancestry Family Tree — Ancestry Family Tree

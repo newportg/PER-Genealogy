@@ -1,0 +1,26 @@
+.md-header__button.app-link {
+  align-items: center;
+  display: flex;
+  font-size: .7rem;
+  font-weight: 700;
+  gap: .3rem;
+  white-space: nowrap;
+}
+
+.app-link .md-icon {
+  display: flex;
+}
+
+.app-link__short {
+  display: none;
+}
+
+@media screen and (max-width: 44.984375em) {
+  .app-link__full {
+    display: none;
+  }
+
+  .app-link__short {
+    display: inline;
+  }
+}
