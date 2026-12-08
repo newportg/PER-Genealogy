@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [John Saunder * of Parkhouse als Odworth](john-saunder-of-parkhouse-als-odworth-27488067.md) (1612–1655)
+- [Ann Gate](ann-gate-27488065.md) (1615–1694)
 
 ## Spouses
 

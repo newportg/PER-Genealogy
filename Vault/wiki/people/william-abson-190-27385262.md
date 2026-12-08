@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [William Abson, Sr 380](william-abson-sr-380-27487597.md) (1717–1781)
+- [Sara Hirst](sara-hirst-27487595.md) (1722–1781)
 
 ## Spouses
 

@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Richard Mockford](richard-mockford-27488958.md) (1621–1687)
+- [Fanny Mockford](fanny-mockford-27488979.md) (1624–1653)
 
 ## Spouses
 

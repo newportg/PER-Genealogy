@@ -14,7 +14,7 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Jeremiah Austin](jeremiah-austin-27487602.md) (1720–)
 
 ## Spouses
 

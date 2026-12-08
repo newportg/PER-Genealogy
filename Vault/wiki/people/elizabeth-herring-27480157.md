@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Rowland HERRING (7xGGF)](rowland-herring-7xggf-27487542.md) (1708–1763)
+- [Sarah Justice](sarah-justice-27487533.md) (1709–1806)
 
 ## Spouses
 

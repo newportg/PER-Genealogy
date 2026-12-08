@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Thomas Holt](thomas-holt-27487494.md) (1753–1841)
+- [Sarah Holt (Widow)](sarah-holt-widow-27487490.md) (1754–1834)
 
 ## Spouses
 

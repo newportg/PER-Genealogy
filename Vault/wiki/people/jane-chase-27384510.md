@@ -14,7 +14,7 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Stephen CHASE](stephen-chase-27489320.md) (?–1662)
 
 ## Spouses
 

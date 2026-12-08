@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Raulph Dale](raulph-dale-27488386.md) (1634–1675)
+- [Walsingham Lee](walsingham-lee-27488381.md) (1635–1701)
 
 ## Spouses
 

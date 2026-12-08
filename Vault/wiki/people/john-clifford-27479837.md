@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [John Andrews Clifford](john-andrews-clifford-27487498.md) (1749–1831)
+- [Ann Goff Goss 🧬*(3)](ann-goff-goss-3-27487496.md) (1740–1792)
 
 ## Spouses
 

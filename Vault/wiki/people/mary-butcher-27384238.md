@@ -14,7 +14,7 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Thomas Butcher](thomas-butcher-27489655.md) (1630–1682)
 
 ## Spouses
 

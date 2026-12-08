@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [John Howell](john-howell-27489147.md) (1636–)
+- [Mary Lester](mary-lester-27489195.md) (1624–1719)
 
 ## Spouses
 

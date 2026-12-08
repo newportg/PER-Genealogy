@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [James Lock “Locke”](james-lock-locke-27488599.md) (1677–)
+- [Mary Rayman](mary-rayman-27488589.md)
 
 ## Spouses
 

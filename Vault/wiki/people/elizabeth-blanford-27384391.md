@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Edward Blanford](edward-blanford-27489589.md) (?–1657)
+- [Alice Prike](alice-prike-27489573.md) (1615–1657)
 
 ## Spouses
 

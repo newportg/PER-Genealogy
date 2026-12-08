@@ -1126,5 +1126,72 @@
   "ev": {},
   "desc": "",
   "notes": []
+ },
+ "I162827485690": {
+  "src": [
+   {
+    "t": "Ancestry Family Tree",
+    "p": "Ancestry Family Tree"
+   }
+  ],
+  "ev": {},
+  "desc": "",
+  "notes": []
+ },
+ "I162827485691": {
+  "src": [
+   {
+    "t": "Ancestry Family Tree",
+    "p": "Ancestry Family Tree"
+   }
+  ],
+  "ev": {},
+  "desc": "",
+  "notes": []
+ },
+ "I162827487390": {
+  "src": [
+   {
+    "t": "London, England, Church of England Deaths and Burials, 1813-2003",
+    "p": "London Metropolitan Archives; London, England, UK; London Church of England Parish Registers; Reference Number: DRO/174/A/04/001"
+   },
+   {
+    "t": "Ancestry Family Tree",
+    "p": "Ancestry Family Tree"
+   }
+  ],
+  "ev": {
+   "BURI": [
+    {
+     "v": "",
+     "date": "31 Oct 1817",
+     "place": "England"
+    }
+   ]
+  },
+  "desc": "",
+  "notes": []
+ },
+ "I162827487391": {
+  "src": [
+   {
+    "t": "Ancestry Family Tree",
+    "p": "Ancestry Family Tree"
+   }
+  ],
+  "ev": {},
+  "desc": "",
+  "notes": []
+ },
+ "I162827487392": {
+  "src": [
+   {
+    "t": "Ancestry Family Tree",
+    "p": "Ancestry Family Tree"
+   }
+  ],
+  "ev": {},
+  "desc": "",
+  "notes": []
  }
 }

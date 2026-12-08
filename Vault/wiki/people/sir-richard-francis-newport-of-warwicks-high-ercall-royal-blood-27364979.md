@@ -46,3 +46,9 @@ None recorded
 ## Children
 
 None recorded
+
+## Online research
+
+Matched on name, dates and place from public sources; treat as leads to verify.
+
+- **Correction** (high confidence): Matches Sir Richard Newport of High Ercall, Shropshire, eldest son of Thomas Newport; died 12 September 1570 (agrees). Wikipedia gives birth as by 1511-12, not 1518 as in the tree. — [source](https://en.wikipedia.org/wiki/Richard_Newport_(died_1570))

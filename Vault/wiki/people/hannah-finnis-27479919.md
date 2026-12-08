@@ -14,7 +14,7 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Joseph Finnis](joseph-finnis-27487973.md) (1749–1820)
 
 ## Spouses
 

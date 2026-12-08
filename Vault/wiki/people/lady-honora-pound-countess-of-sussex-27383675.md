@@ -28,3 +28,9 @@ None recorded
 ## Children
 
 - [Lady Mary Grey-Radclyffe](lady-mary-grey-radclyffe-27383405.md) (1550–1590)
+
+## Online research
+
+Matched on name, dates and place from public sources; treat as leads to verify.
+
+- **Verified** (high confidence): Wikipedia records that Henry Radclyffe, 4th Earl of Sussex, married Honora Pound, daughter of Anthony Pound of Drayton, Farlington, Hampshire, on 6 February 1549. Spouse, father and place agree with the tree. — [source](https://en.wikipedia.org/wiki/Henry_Radclyffe,_4th_Earl_of_Sussex)

@@ -14,7 +14,7 @@ tags: [person]
 
 ## Parents
 
-- [John Davy](john-davy-27485690.md) (1777–1825)
+- [John Davy](john-davy-27485690.md) (1781–1825)
 - [Hannah Siver](hannah-siver-27485691.md) (1780–1825)
 
 ## Spouses
@@ -23,7 +23,7 @@ tags: [person]
 
 ## Siblings
 
-None recorded
+- [Ann Davy](ann-davy-27487392.md) (1806–1882)
 
 ## Children
 

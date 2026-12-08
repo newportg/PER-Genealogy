@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [James Leney](james-leney-27487893.md) (1760–1821)
+- [Sarah Woodgate](sarah-woodgate-27487889.md) (1766–1865)
 
 ## Spouses
 

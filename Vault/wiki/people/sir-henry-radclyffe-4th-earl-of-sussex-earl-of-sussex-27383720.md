@@ -27,3 +27,9 @@ None recorded
 ## Children
 
 - [Lady Mary Grey-Radclyffe](lady-mary-grey-radclyffe-27383405.md) (1550–1590)
+
+## Online research
+
+Matched on name, dates and place from public sources; treat as leads to verify.
+
+- **Verified** (high confidence): Matches Henry Radclyffe, 4th Earl of Sussex, KG (c. 1530 - 14 December 1593), son of Henry Radclyffe, 2nd Earl of Sussex, and Elizabeth Howard. Parents and death date agree with the tree. — [source](https://en.wikipedia.org/wiki/Henry_Radclyffe,_4th_Earl_of_Sussex)

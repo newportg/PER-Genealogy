@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [EDWARD COLEMAN](edward-coleman-27489565.md) (1637–1665)
+- [Jane Chase](jane-chase-27489357.md) (1634–1684)
 
 ## Spouses
 

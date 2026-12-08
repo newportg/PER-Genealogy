@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Christopher Jay](christopher-jay-27489638.md) (1635–1697)
+- [Mary](mary-27489626.md) (1610–)
 
 ## Spouses
 

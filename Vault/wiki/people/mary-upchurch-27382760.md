@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Nicholas Upchurch](nicholas-upchurch-27487792.md) (1671–1745)
+- [Jane Dowling](jane-dowling-27487741.md) (1682–1729)
 
 ## Spouses
 

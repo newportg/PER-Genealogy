@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [William George Coleman](william-george-coleman-27489335.md) (1612–1680)
+- [Mary Pamflet](mary-pamflet-27489330.md) (1619–1680)
 
 ## Spouses
 

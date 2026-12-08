@@ -14,7 +14,7 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Francis Jenner nee Reade](francis-jenner-nee-reade-27489601.md) (1635–1690)
 
 ## Spouses
 

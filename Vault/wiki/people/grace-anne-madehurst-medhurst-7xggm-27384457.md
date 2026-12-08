@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Jerimiah Medhurst](jerimiah-medhurst-27489351.md) (1635–1695)
+- [Grace Wood Medhurst](grace-wood-medhurst-27489342.md) (1636–1738)
 
 ## Spouses
 

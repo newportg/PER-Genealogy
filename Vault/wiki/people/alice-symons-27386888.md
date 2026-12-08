@@ -14,7 +14,7 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Ewen Symons Junior](ewen-symons-junior-27488374.md) (1660–)
 
 ## Spouses
 

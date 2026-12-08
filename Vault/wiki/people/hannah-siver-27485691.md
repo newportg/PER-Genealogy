@@ -18,7 +18,7 @@ tags: [person]
 
 ## Spouses
 
-- [John Davy](john-davy-27485690.md) (1777–1825)
+- [John Davy](john-davy-27485690.md) (1781–1825 · m. 6 Dec 1799, Heston, Middlesex, England)
 
 ## Siblings
 
@@ -26,4 +26,9 @@ None recorded
 
 ## Children
 
+- [Ann Davy](ann-davy-27487392.md) (1806–1882)
 - [Thomas Davey](thomas-davey-27479805.md) (1811–1877)
+
+## Sources in the family tree
+
+- Ancestry Family Tree — Ancestry Family Tree

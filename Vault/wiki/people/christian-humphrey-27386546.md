@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Simon Humphrey](simon-humphrey-27487981.md) (1682–1758)
+- [Mary Goldsmith](mary-goldsmith-27487979.md) (1692–1732)
 
 ## Spouses
 

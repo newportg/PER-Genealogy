@@ -14,7 +14,7 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Joan (Jonne) Hother](joan-jonne-hother-27488090.md) (1495–1575)
 
 ## Spouses
 

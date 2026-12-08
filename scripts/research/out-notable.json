@@ -1,0 +1,68 @@
+{
+  "I162827383675": {
+    "findings": [
+      {
+        "category": "verified",
+        "summary": "Wikipedia records that Henry Radclyffe, 4th Earl of Sussex, married Honora Pound, daughter of Anthony Pound of Drayton, Farlington, Hampshire, on 6 February 1549. Spouse, father and place agree with the tree.",
+        "url": "https://en.wikipedia.org/wiki/Henry_Radclyffe,_4th_Earl_of_Sussex",
+        "confidence": "high"
+      }
+    ],
+    "images": []
+  },
+  "I162827379177": {
+    "findings": [
+      {
+        "category": "correction",
+        "summary": "Probably Sir George Chudleigh, 1st Baronet, of Ashton, Devon, MP and JP. Wikipedia gives birth 15 June 1582 at Ashton Manor and death 15 January 1658 at Ashton Manor, wife Mary Strode. The tree has born 1604 at Stow on the Wold, died 15 January 1657 at Ashton, wife Ellen Abbott: the death day and place agree, but the birth, spouse and possibly the year (old-style dating) do not.",
+        "url": "https://en.wikipedia.org/wiki/Sir_George_Chudleigh,_1st_Baronet",
+        "confidence": "medium"
+      }
+    ],
+    "images": []
+  },
+  "I162827383720": {
+    "findings": [
+      {
+        "category": "verified",
+        "summary": "Matches Henry Radclyffe, 4th Earl of Sussex, KG (c. 1530 - 14 December 1593), son of Henry Radclyffe, 2nd Earl of Sussex, and Elizabeth Howard. Parents and death date agree with the tree.",
+        "url": "https://en.wikipedia.org/wiki/Henry_Radclyffe,_4th_Earl_of_Sussex",
+        "confidence": "high"
+      }
+    ],
+    "images": []
+  },
+  "I162827364979": {
+    "findings": [
+      {
+        "category": "correction",
+        "summary": "Matches Sir Richard Newport of High Ercall, Shropshire, eldest son of Thomas Newport; died 12 September 1570 (agrees). Wikipedia gives birth as by 1511-12, not 1518 as in the tree.",
+        "url": "https://en.wikipedia.org/wiki/Richard_Newport_(died_1570)",
+        "confidence": "high"
+      }
+    ],
+    "images": []
+  },
+  "I162827383941": {
+    "findings": [
+      {
+        "category": "correction",
+        "summary": "Probably Sir Anthony Wingfield KG of Letheringham, Suffolk, Vice-Chamberlain of the Household under Edward VI. Wikipedia gives birth before 1488 and death 15 August 1552; the tree has born 1500 and died 18 November 1553, so these dates look wrong.",
+        "url": "https://en.wikipedia.org/wiki/Anthony_Wingfield",
+        "confidence": "medium"
+      }
+    ],
+    "images": []
+  },
+  "I162827389361": {
+    "findings": [
+      {
+        "category": "correction",
+        "summary": "Killigrew of Arwenack, Penryn, Cornwall. Wikipedia lists Sir John Killigrew (died 5 March 1584) as the second Governor of Pendennis Castle (1568-1584), citing his father's brass; this entry (died 1567) is probably that father, so the first-governor claim is plausible. The tree's birth year of 1508 and the 'Lord Fowey' title are unverified.",
+        "url": "https://en.wikipedia.org/wiki/John_Killigrew_(died_1584)",
+        "confidence": "medium"
+      }
+    ],
+    "images": []
+  }
+}

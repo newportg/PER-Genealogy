@@ -53,7 +53,10 @@ extras_path = root / "scripts" / "people-extras.json"
 extras = json.loads(extras_path.read_text(encoding="utf-8")) if extras_path.exists() else {}
 research = {}
 for f in sorted((root / "scripts" / "research").glob("out-*.json")):
-    research.update(json.loads(f.read_text(encoding="utf-8")))
+    for pid, r in json.loads(f.read_text(encoding="utf-8")).items():
+        merged = research.setdefault(pid, {"findings": [], "images": []})
+        merged["findings"] += r.get("findings", [])
+        merged["images"] += r.get("images", [])
 
 EVENT_LABELS = {"BAPM": "Baptism", "RESI": "Residence", "BURI": "Burial", "OCCU": "Occupation",
                 "CENS": "Census", "EMIG": "Emigration", "IMMI": "Immigration"}

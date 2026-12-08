@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Thomas Rapley](thomas-rapley-27488015.md) (1648–1715)
+- [Anne Wales](anne-wales-27488012.md) (1650–1719)
 
 ## Spouses
 

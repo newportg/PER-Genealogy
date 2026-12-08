@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Richard Greenfield Snr](richard-greenfield-snr-27489670.md) (1620–1685)
+- [Jane Washer](jane-washer-27489662.md) (1615–1690)
 
 ## Spouses
 

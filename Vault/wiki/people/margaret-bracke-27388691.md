@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [William Bracke](william-bracke-27489203.md) (1618–)
+- [Mary Martindale](mary-martindale-27489218.md) (1622–)
 
 ## Spouses
 

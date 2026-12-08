@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Daniel Tydy](daniel-tydy-27488583.md) (1689–1748)
+- [Ann Lanaway](ann-lanaway-27488577.md) (1700–1734)
 
 ## Spouses
 

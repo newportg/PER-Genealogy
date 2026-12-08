@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [John Baker 🧬](john-baker-27489226.md) (1659–1734)
+- [Alice Parham 🧬](alice-parham-27489231.md) (1663–)
 
 ## Spouses
 

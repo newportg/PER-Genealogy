@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [John Snookes](john-snookes-27489619.md) (1637–1712)
+- [Ann Mockford](ann-mockford-27489609.md) (1638–1702)
 
 ## Spouses
 

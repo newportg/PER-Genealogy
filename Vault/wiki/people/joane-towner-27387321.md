@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Stevene Towner](stevene-towner-27488405.md) (1601–1665)
+- [Alice Geere](alice-geere-27488400.md) (1588–1630)
 
 ## Spouses
 

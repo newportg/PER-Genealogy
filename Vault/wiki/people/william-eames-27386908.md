@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [Thomas Eames](thomas-eames-27488116.md) (1638–)
+- [Mary Pay](mary-pay-27488106.md) (1627–)
 
 ## Spouses
 
