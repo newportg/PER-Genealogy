@@ -83,10 +83,6 @@ let sides = new Map();
 // The MkDocs wiki is published one level above the app.
 const WIKI_URL = window.WIKI_URL || "../";
 document.getElementById("wiki-link").href = WIKI_URL;
-function wikiNoteUrl(p) {
-  const base = p.n.normalize("NFKD").replace(/[^\x00-\x7f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "unknown";
-  return `${WIKI_URL}wiki/people/${base}-${p.id.replace(/^I/, "").slice(-8).toLowerCase()}/`;
-}
 const SIDE_LABEL = { P: "Paternal line", M: "Maternal line", B: "Both lines" };
 const SIDE_COLOUR = { P: "#4aa3ff", M: "#ff8a5c", B: "#b27cff" };
 
@@ -337,9 +333,6 @@ function select(id, scroll) {
     t.addEventListener("click", () => { view = key; select(id); });
     tabs.append(t);
   });
-  const wiki = el("a", "button button-quiet wiki-note", "Wiki note");
-  wiki.href = wikiNoteUrl(p);
-  tabs.append(wiki);
   const body = view === "tree"
     ? [treeView(p)]
     : view === "map"
