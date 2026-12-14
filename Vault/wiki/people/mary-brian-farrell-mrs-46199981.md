@@ -36,7 +36,12 @@ tags: [person]
 
 - [John Francis Brian](john-francis-brian-46199607.md) (1945–2008)
 
+## Other recorded details
+
+- **Residence:** 1926, Boherygeela, Limerick, Ireland
+
 ## Sources in the family tree
 
 - Ancestry Family Tree — Ancestry Family Tree
 - England & Wales, Civil Registration Marriage Index, 1916-2005 — General Register Office; United Kingdom; Volume: 3a; Page: 676
+- Ireland, 1926 Census of the Irish Free State — The National Archives of Ireland; Dublin, Ireland; Census of Ireland 1926; URL: https://nationalarchives.ie/collections/search-the-1926-census/

@@ -27,4 +27,8 @@ None recorded
 
 ## Children
 
-- [Mable isabel ethel Raynsford](mable-isabel-ethel-raynsford-27381897.md)
+- [Mabel Isobel Ethel Brooks](mabel-isobel-ethel-brooks-27381897.md) (1908–1995)
+
+## Sources in the family tree
+
+- England, Select Births and Christenings, 1538-1975

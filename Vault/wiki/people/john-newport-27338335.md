@@ -3,14 +3,14 @@ title: "John Newport"
 gedcom_id: I162827338335
 sex: M
 born: "1630, Sparsholt, Berkshire, England"
-died: "Unknown"
+died: "abt 1659"
 tags: [person]
 ---
 
 # John Newport
 
 - **Born:** 1630, Sparsholt, Berkshire, England
-- **Died:** Unknown
+- **Died:** abt 1659
 
 ## Parents
 
@@ -19,11 +19,11 @@ tags: [person]
 
 ## Spouses
 
-- [Elizabeth Winner](elizabeth-winner-27338346.md) (1635–1696)
+- [Elizabeth Winner](elizabeth-winner-27338346.md) (1635–1696 · m. 6 Oct 1659, Wantage,Berkshire,England)
 
 ## Siblings
 
-- [Mary NEWPORT](mary-newport-27356374.md) (1631–)
+- [Mary NEWPORT](mary-newport-27356374.md) (1631–1648)
 - [Anne Newport](anne-newport-27356391.md) (1633–)
 - [Dorothy Newport](dorothy-newport-27356400.md) (1633–)
 - [Barbara Newport](barbara-newport-27356418.md) (1635–)
@@ -39,8 +39,10 @@ tags: [person]
 - [John Newport 1662](john-newport-1662-27356562.md) (1662–1689)
 - [Robert NEWPORT](robert-newport-27356264.md) (1664–)
 - [Thomas Newport](thomas-newport-27356547.md) (1667–1667)
-- [Mary NEWPORT](mary-newport-27356522.md) (1669–1669)
 - [Robert Newport](robert-newport-27356617.md)
-- [Richard Newport](richard-newport-27356657.md) (1660–)
-- [Thomas Newport](thomas-newport-27356645.md) (1667–1667)
-- [Mary Newport](mary-newport-27356630.md) (1669–1669)
+- [Mary NEWPORT](mary-newport-27920152.md) (1669–1669)
+
+## Sources in the family tree
+
+- England, Select Marriages, 1538-1973
+- Ancestry Family Tree — Ancestry Family Tree

@@ -14,7 +14,8 @@ tags: [person]
 
 ## Parents
 
-None recorded
+- [James Seymour](james-seymour-27546036.md) (1846–1893)
+- [Ann Whittick](ann-whittick-27546049.md) (1849–1926)
 
 ## Spouses
 

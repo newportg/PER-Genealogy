@@ -2,15 +2,15 @@
 title: "Charles Newport"
 gedcom_id: I162827324763
 sex: M
-born: "October 1845, Northleach, Gloucestershire"
-died: "December 1896, Gloucestershire, United Kingdom"
+born: "25 Nov 1854, Winson, Gloucestershire, England"
+died: "October 1896, Gloucester, Gloucestershire"
 tags: [person]
 ---
 
 # Charles Newport
 
-- **Born:** October 1845, Northleach, Gloucestershire
-- **Died:** December 1896, Gloucestershire, United Kingdom
+- **Born:** 25 Nov 1854, Winson, Gloucestershire, England
+- **Died:** October 1896, Gloucester, Gloucestershire
 
 ## Parents
 
@@ -19,7 +19,7 @@ tags: [person]
 
 ## Spouses
 
-- [Martha Hall](martha-hall-27324772.md) (1852–1923)
+- [Martha Hall](martha-hall-27324772.md) (1852–1923 · m. 13 Oct 1870, Winson, Gloucestershire)
 
 ## Siblings
 
@@ -34,3 +34,7 @@ None recorded
 - [Alice Newport](alice-newport-27340326.md) (1881–1953)
 - [Ernest Edward Newport](ernest-edward-newport-27340546.md) (1884–1958)
 - [Ethel Maud Newport](ethel-maud-newport-27340602.md) (1891–1892)
+
+## Sources in the family tree
+
+- Ancestry Family Tree — Ancestry Family Tree

@@ -28,3 +28,7 @@ None recorded
 ## Children
 
 None recorded
+
+## Sources in the family tree
+
+- England & Wales, Civil Registration Birth Index, 1916-2007 — General Register Office; United Kingdom

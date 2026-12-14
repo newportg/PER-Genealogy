@@ -23,8 +23,8 @@ None recorded
 
 ## Siblings
 
-- [John Newport](john-newport-27338335.md) (1630–)
-- [Mary NEWPORT](mary-newport-27356374.md) (1631–)
+- [John Newport](john-newport-27338335.md) (1630–1659)
+- [Mary NEWPORT](mary-newport-27356374.md) (1631–1648)
 - [Dorothy Newport](dorothy-newport-27356400.md) (1633–)
 - [Barbara Newport](barbara-newport-27356418.md) (1635–)
 - [Henry Newport](henry-newport-27356430.md) (1637–1687)

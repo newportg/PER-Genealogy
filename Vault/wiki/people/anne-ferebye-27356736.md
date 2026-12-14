@@ -18,7 +18,7 @@ None recorded
 
 ## Spouses
 
-- [Hughe Newporte](hughe-newporte-27338455.md) (?–1594)
+- [Hughe Newporte](hughe-newporte-27338455.md) (1548–1594 · m. 1 Aug 1588, Gloucestershire, England)
 
 ## Siblings
 
@@ -27,3 +27,7 @@ None recorded
 ## Children
 
 None recorded
+
+## Sources in the family tree
+
+- Ancestry Family Tree — Ancestry Family Tree

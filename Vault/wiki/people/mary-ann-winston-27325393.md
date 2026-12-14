@@ -27,4 +27,4 @@ None recorded
 
 ## Children
 
-- [Charles Newport](charles-newport-27324763.md) (1845–1896)
+- [Charles Newport](charles-newport-27324763.md) (1854–1896)

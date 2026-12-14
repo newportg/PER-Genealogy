@@ -19,7 +19,7 @@ tags: [person]
 
 ## Spouses
 
-None recorded
+- [John O'Sullivan](john-o-sullivan-27556626.md) (1913–1985 · m. 4/7/1936, church, of, bruff, Kilmallock, Limerick, Ireland)
 
 ## Siblings
 
@@ -34,7 +34,7 @@ None recorded
 
 ## Children
 
-None recorded
+- [Eileen O'Sullivan](eileen-o-sullivan-27556911.md)
 
 ## Sources in the family tree
 

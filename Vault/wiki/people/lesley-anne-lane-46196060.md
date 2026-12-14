@@ -19,7 +19,7 @@ tags: [person]
 
 ## Spouses
 
-- [Robert E Lane](robert-e-lane-46198163.md) (m. 1987, Wrekin, Shropshire, United Kingdom)
+- [Robert E Lane](robert-e-lane-46198163.md) (1957– · m. 1987, Wrekin, Shropshire, United Kingdom)
 
 ## Siblings
 

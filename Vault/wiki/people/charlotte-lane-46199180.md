@@ -14,7 +14,7 @@ tags: [person]
 
 ## Parents
 
-- [Robert E Lane](robert-e-lane-46198163.md)
+- [Robert E Lane](robert-e-lane-46198163.md) (1957–)
 - [Lesley anne Lane](lesley-anne-lane-46196060.md) (1963–)
 
 ## Spouses

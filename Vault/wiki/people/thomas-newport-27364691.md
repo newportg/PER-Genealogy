@@ -23,8 +23,8 @@ None recorded
 
 ## Siblings
 
+- [Hughe Newporte](hughe-newporte-27338455.md) (1548–1594)
 - [William Newport](william-newport-27364650.md) (1568–)
-- [Hughe Newporte](hughe-newporte-27338455.md) (?–1594)
 - [Edmound Newport](edmound-newport-27364716.md)
 - [John Newport](john-newport-27364739.md)
 - [Phillip Newport](phillip-newport-27364770.md) (?–1613)

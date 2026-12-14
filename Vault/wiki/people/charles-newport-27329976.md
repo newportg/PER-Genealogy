@@ -19,7 +19,7 @@ tags: [person]
 
 ## Spouses
 
-- [Frances WILLOUGHBY](frances-willoughby-27329997.md) (1692–)
+- [Frances WILLOUGHBY](frances-willoughby-27329997.md) (1692– · m. 23 Oct 1716, Shrivenham,Berkshire,England)
 
 ## Siblings
 
@@ -28,4 +28,12 @@ tags: [person]
 
 ## Children
 
-- [John NEWPORT](john-newport-27329936.md) (1731–)
+- [Jane Newport](jane-newport-27529471.md) (1717–)
+- [Mary NEWPORT](mary-newport-27529469.md) (1720–)
+- [Frances NEWPORT](frances-newport-27529470.md) (1724–)
+- [Charles NEWPORT](charles-newport-27529468.md) (1729–)
+- [John NEWPORT](john-newport-27329936.md) (1731–1785)
+
+## Sources in the family tree
+
+- Ancestry Family Tree — Ancestry Family Tree

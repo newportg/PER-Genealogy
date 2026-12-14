@@ -14,8 +14,8 @@ tags: [person]
 
 ## Parents
 
-- [Brian Prendergast](brian-prendergast-27484965.md)
-- [Mary Prendergast](mary-prendergast-27486363.md)
+- [Patrick Brian Prendergast](patrick-brian-prendergast-27484965.md)
+- [Pauline Prendergast](pauline-prendergast-27486363.md)
 
 ## Spouses
 
@@ -23,7 +23,7 @@ None recorded
 
 ## Siblings
 
-- [Clare Prendergast](clare-prendergast-27486280.md)
+- [Clare C Prendergast](clare-c-prendergast-27486280.md)
 
 ## Children
 

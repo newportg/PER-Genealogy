@@ -3,14 +3,14 @@ title: "Mary NEWPORT"
 gedcom_id: I162827356374
 sex: F
 born: "ABT JAN 1631, Sparsholt, Berkshire, England"
-died: "Unknown"
+died: "1648, Sparsholt, Berkshire, England"
 tags: [person]
 ---
 
 # Mary NEWPORT
 
 - **Born:** ABT JAN 1631, Sparsholt, Berkshire, England
-- **Died:** Unknown
+- **Died:** 1648, Sparsholt, Berkshire, England
 
 ## Parents
 
@@ -23,7 +23,7 @@ None recorded
 
 ## Siblings
 
-- [John Newport](john-newport-27338335.md) (1630–)
+- [John Newport](john-newport-27338335.md) (1630–1659)
 - [Anne Newport](anne-newport-27356391.md) (1633–)
 - [Dorothy Newport](dorothy-newport-27356400.md) (1633–)
 - [Barbara Newport](barbara-newport-27356418.md) (1635–)
@@ -35,3 +35,7 @@ None recorded
 ## Children
 
 None recorded
+
+## Sources in the family tree
+
+- Ancestry Family Tree — Ancestry Family Tree

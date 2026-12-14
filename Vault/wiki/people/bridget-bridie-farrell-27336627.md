@@ -19,7 +19,7 @@ tags: [person]
 
 ## Spouses
 
-- [Prendergast](prendergast-27485495.md)
+- [Ben Prendergast](ben-prendergast-27485495.md)
 
 ## Siblings
 
@@ -34,7 +34,7 @@ tags: [person]
 
 ## Children
 
-- [Brian Prendergast](brian-prendergast-27484965.md)
+- [Patrick Brian Prendergast](patrick-brian-prendergast-27484965.md)
 
 ## Sources in the family tree
 

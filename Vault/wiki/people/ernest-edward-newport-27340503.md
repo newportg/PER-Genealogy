@@ -19,7 +19,7 @@ tags: [person]
 
 ## Spouses
 
-None recorded
+- [Elsie May Jones](elsie-may-jones-27546619.md) (1909–1997 · m. Dec 1934, Birmingham, Warwickshire, England)
 
 ## Siblings
 

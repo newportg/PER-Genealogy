@@ -2,14 +2,14 @@
 title: "Margaret Patrica Thompson"
 gedcom_id: I162146168754
 sex: F
-born: "1941"
+born: "17 Mar 1941"
 died: "Unknown"
 tags: [person]
 ---
 
 # Margaret Patrica Thompson
 
-- **Born:** 1941
+- **Born:** 17 Mar 1941
 - **Died:** Unknown
 
 ## Parents
@@ -33,8 +33,12 @@ tags: [person]
 
 ## Other recorded details
 
+- **Residence:** 1964, Warwickshire, England
 - **Residence:** 1965
 
 ## Sources in the family tree
 
 - England & Wales, Civil Registration Marriage Index, 1916-2005 — General Register Office; United Kingdom; Volume: 9c; Page: 691
+- England & Wales, Civil Registration Birth Index, 1916-2007 — General Register Office; United Kingdom; Reference: Volume 6d, Page 845
+- UK and Ireland, Obituary Index, 2004-Current — Publication Place: Basingtoke, State, Uk; URL: http://www.bmdsonline.co.uk/birmingham-mail/obituary/eveline-thompson/2253967
+- Birmingham, England, Electoral Registers, 1833-1972 — Library of Birmingham; Birmingham, England, UK; Electoral Registers; Description: Register of Electors. Rotton Park, Saltney, Sandwell, Selly Oak, Shard End. Polling Districts 517-624; Date: 1964; Reference: ROE/RP/SAL/SAN/SO/SE/1964/1

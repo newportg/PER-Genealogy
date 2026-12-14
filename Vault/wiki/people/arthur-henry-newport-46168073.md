@@ -19,7 +19,7 @@ tags: [person]
 
 ## Spouses
 
-- [Winifred Lucy Dunn](winifred-lucy-dunn-46168078.md) (1914– · m. 30 May 1936, Warwickshire, England)
+- [Winifred Lucy Dunn](winifred-lucy-dunn-46168078.md) (1913–1996 · m. 30 May 1936, Warwickshire, England)
 
 ## Siblings
 
@@ -36,14 +36,29 @@ tags: [person]
 
 ## Children
 
+- [Jillian Newport](jillian-newport-27795918.md) (1938–2007)
 - [Eric brian Newport](eric-brian-newport-46167633.md) (1939–2019)
-- [Jill Hall](jill-hall-46198678.md)
-- [Linda Jones](linda-jones-46198629.md)
+- [Linda I Newport](linda-i-newport-46198629.md) (1944–2019)
 
 ## Other recorded details
 
+- **Baptism:** 7 Aug 1913, Warwickshire, England
+- **Residence:** 1935, Birmingham, West Midlands, England
+- **Residence:** 22 Oct 1936, Birmingham, West Midlands, England
 - **Residence:** 1939, Birmingham, Warwickshire, England
+- **Residence:** 1939-1940, Warwickshire, England
+- **Burial:** Aug 1974, Birmingham, England
 
 ## Sources in the family tree
 
 - Ancestry Family Tree — Ancestry Family Tree
+- Midlands, England, Electoral Registers, 1832-1965 — Midlands Historical Data; Solihull, West Midlands; Midlands Electoral Rolls 1832-1955
+- Birmingham, England, Church of England Baptisms, 1813-1923 — Library of Birmingham; Birmingham, England, UK; Birmingham Church of England Parish Registers; Reference Number: Dro 63; Archive Roll: 683
+- Birmingham, England, Church of England Marriages and Banns, 1754-1939 — Library of Birmingham; Birmingham, England, UK; Birmingham Church of England Parish Registers; Reference Number: EP 130/2/3/4
+- England & Wales, Civil Registration Death Index, 1916-2007 — General Register Office; United Kingdom; Volume: 34; Page: 0122
+- England & Wales, Civil Registration Marriage Index, 1916-2005 — General Register Office; United Kingdom; Volume: 6d; Page: 344
+- England & Wales, Civil Registration Birth Index, 1837-1915
+- England, Newspapers.com™ Stories and Events Index, 1800's to current — Birmingham Gazette; Publication Date: 22 Oct 1936; Publication Place: Birmingham, West Midlands, England; URL: https://www.newspapers.com/image/783646154/?article=38e263a7-1636-4839-b2de-12f700a4f357&xid=5907&terms=Arthur_Henry_Newport
+- 1939 England and Wales Register — The National Archives; Kew, London, England; 1939 Register; Reference: RG 101/5567A
+- Birmingham, England, Electoral Registers, 1833-1972 — Library of Birmingham; Birmingham, England, UK; Electoral Registers; Description: Register of Electors. Yardley Division Polling Districts 617-686; Date: 1939-1940; Reference: ROE/YAR/1939/40/1
+- Birmingham, England, Birmingham Cemetery and Crematoria Records, 1836-2017 — Birmingham City Council; Birmingham, England; Birmingham City Council’s Cemeteries and Crematoria Records; URL: https://birminghamburialrecords.co.uk/

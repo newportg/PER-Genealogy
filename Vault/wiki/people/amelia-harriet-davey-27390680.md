@@ -27,4 +27,4 @@ None recorded
 
 ## Children
 
-- [William george Brooks](william-george-brooks-27381944.md)
+- [William george Brooks](william-george-brooks-27381944.md) (1908–)

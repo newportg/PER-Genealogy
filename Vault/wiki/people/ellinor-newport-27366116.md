@@ -14,7 +14,7 @@ tags: [person]
 
 ## Parents
 
-- [Hughe Newporte](hughe-newporte-27338455.md) (?–1594)
+- [Hughe Newporte](hughe-newporte-27338455.md) (1548–1594)
 
 ## Spouses
 

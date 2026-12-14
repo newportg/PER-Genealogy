@@ -23,7 +23,7 @@ None recorded
 
 ## Siblings
 
-- [Mark Arnold](mark-arnold-27367603.md)
+- [Mark Arnold](mark-arnold-27367603.md) (1971–)
 
 ## Children
 

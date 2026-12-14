@@ -38,6 +38,14 @@ None recorded
 
 None recorded
 
+## Other recorded details
+
+- **Baptism:** 10 Jun 1920, Warwickshire, England
+- **Burial:** Birmingham, Metropolitan Borough of Birmingham, West Midlands, England
+
 ## Sources in the family tree
 
 - Ancestry Family Tree — Ancestry Family Tree
+- Birmingham, England, Church of England Baptisms, 1813-1923 — Library of Birmingham; Birmingham, England, UK; Birmingham Church of England Parish Registers; Reference Number: Dro 63; Archive Roll: 683
+- England & Wales, Civil Registration Death Index, 1916-2007 — General Register Office; United Kingdom; Volume: 9c; Page: 176
+- UK and Ireland, Find a Grave® Index, 1300s-Current

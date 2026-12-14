@@ -23,7 +23,7 @@ None recorded
 
 ## Siblings
 
-- [Maxine Whitehouse](maxine-whitehouse-27325155.md)
+- [Maxine E Whitehouse](maxine-e-whitehouse-27325155.md) (1969–)
 
 ## Children
 

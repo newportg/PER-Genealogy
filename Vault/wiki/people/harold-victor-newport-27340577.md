@@ -19,7 +19,7 @@ tags: [person]
 
 ## Spouses
 
-- [Alice Joyce Smith\Nicholson](alice-joyce-smith-nicholson-27354301.md) (1923–1991)
+- [Alice Joyce Smith\Nicholson](alice-joyce-smith-nicholson-27354301.md) (1923–1991 · m. Jul 1952, Birmingham, Warwickshire, United Kingdom)
 
 ## Siblings
 

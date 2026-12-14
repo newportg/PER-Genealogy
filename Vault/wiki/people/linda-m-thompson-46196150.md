@@ -28,8 +28,8 @@ tags: [person]
 
 ## Children
 
+- [Mark Arnold](mark-arnold-27367603.md) (1971–)
 - [Paul Arnold](paul-arnold-27367565.md)
-- [Mark Arnold](mark-arnold-27367603.md)
 
 ## Sources in the family tree
 

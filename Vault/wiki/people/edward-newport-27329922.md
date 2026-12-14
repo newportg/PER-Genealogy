@@ -14,7 +14,7 @@ tags: [person]
 
 ## Parents
 
-- [John NEWPORT](john-newport-27329936.md) (1731–)
+- [John NEWPORT](john-newport-27329936.md) (1731–1785)
 - [Mary Smith](mary-smith-27330029.md)
 
 ## Spouses
@@ -33,4 +33,5 @@ None recorded
 
 ## Sources in the family tree
 
+- England, Select Births and Christenings, 1538-1975
 - Ancestry Family Tree — Ancestry Family Tree

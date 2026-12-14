@@ -28,10 +28,15 @@ tags: [person]
 
 ## Children
 
-- [Maxine Whitehouse](maxine-whitehouse-27325155.md)
+- [Maxine E Whitehouse](maxine-e-whitehouse-27325155.md) (1969–)
 - [Sarah Marie Thompson](sarah-marie-thompson-27325174.md)
+
+## Other recorded details
+
+- **Residence:** 2011-2015, Birmingham, West Midlands, England
 
 ## Sources in the family tree
 
 - England & Wales, Civil Registration Marriage Index, 1916-2005 — General Register Office; United Kingdom; Volume: 9c; Page: 315
 - England & Wales, Civil Registration Birth Index, 1916-2007 — General Register Office; United Kingdom; Reference: Volume 9c, Page 667
+- UK, Electoral Registers, 2011-2018

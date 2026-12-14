@@ -27,4 +27,4 @@ None recorded
 
 ## Children
 
-- [Winifred Lucy Dunn](winifred-lucy-dunn-46168078.md) (1914–)
+- [Winifred Lucy Dunn](winifred-lucy-dunn-46168078.md) (1913–1996)

@@ -14,8 +14,8 @@ tags: [person]
 
 ## Parents
 
-- [William george Brooks](william-george-brooks-27381944.md)
-- [Mable isabel ethel Raynsford](mable-isabel-ethel-raynsford-27381897.md)
+- [William george Brooks](william-george-brooks-27381944.md) (1908–)
+- [Mabel Isobel Ethel Brooks](mabel-isobel-ethel-brooks-27381897.md) (1908–1995)
 
 ## Spouses
 
@@ -23,7 +23,8 @@ tags: [person]
 
 ## Siblings
 
-None recorded
+- [Irene May Brooks](irene-may-brooks-27540760.md) (1931–)
+- [Doreen June Brooks](doreen-june-brooks-27540633.md)
 
 ## Children
 

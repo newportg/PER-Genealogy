@@ -14,7 +14,7 @@ tags: [person]
 
 ## Parents
 
-- [John Newport](john-newport-27338335.md) (1630–)
+- [John Newport](john-newport-27338335.md) (1630–1659)
 - [Elizabeth Winner](elizabeth-winner-27338346.md) (1635–1696)
 
 ## Spouses
@@ -27,7 +27,6 @@ None recorded
 - [John Newport 1662](john-newport-1662-27356562.md) (1662–1689)
 - [Robert NEWPORT](robert-newport-27356264.md) (1664–)
 - [Thomas Newport](thomas-newport-27356547.md) (1667–1667)
-- [Mary NEWPORT](mary-newport-27356522.md) (1669–1669)
 - [Robert Newport](robert-newport-27356617.md)
 
 ## Children

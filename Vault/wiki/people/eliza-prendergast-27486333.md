@@ -14,7 +14,7 @@ tags: [person]
 
 ## Parents
 
-- [Clare Prendergast](clare-prendergast-27486280.md)
+- [Clare C Prendergast](clare-c-prendergast-27486280.md)
 
 ## Spouses
 

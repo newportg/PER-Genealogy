@@ -18,7 +18,7 @@ None recorded
 
 ## Spouses
 
-- [John Newport](john-newport-27338335.md) (1630–)
+- [John Newport](john-newport-27338335.md) (1630–1659 · m. 6 Oct 1659, Wantage,Berkshire,England)
 
 ## Siblings
 
@@ -31,5 +31,8 @@ None recorded
 - [John Newport 1662](john-newport-1662-27356562.md) (1662–1689)
 - [Robert NEWPORT](robert-newport-27356264.md) (1664–)
 - [Thomas Newport](thomas-newport-27356547.md) (1667–1667)
-- [Mary NEWPORT](mary-newport-27356522.md) (1669–1669)
 - [Robert Newport](robert-newport-27356617.md)
+
+## Sources in the family tree
+
+- England, Select Marriages, 1538-1973

@@ -2,14 +2,14 @@
 title: "Mark Arnold"
 gedcom_id: I162827367603
 sex: M
-born: "Unknown"
+born: "Oct 1971, Bromsgrove, Hereford & Worcester"
 died: "Unknown"
 tags: [person]
 ---
 
 # Mark Arnold
 
-- **Born:** Unknown
+- **Born:** Oct 1971, Bromsgrove, Hereford & Worcester
 - **Died:** Unknown
 
 ## Parents
@@ -28,3 +28,14 @@ None recorded
 ## Children
 
 None recorded
+
+## Other recorded details
+
+- **Residence:** 2001, Worcester, Uk
+- **Residence:** 2013-2015, Bromsgrove, Worcestershire, England
+
+## Sources in the family tree
+
+- England & Wales, Civil Registration Birth Index, 1916-2007 — General Register Office; United Kingdom; Reference: Volume 9d, Page 126
+- UK,  Phone Book Indexes, 2001 and 2003 — Kapitol S.a.; Brussels, Belgium; Phonebook Indexes
+- UK, Electoral Registers, 2011-2018
